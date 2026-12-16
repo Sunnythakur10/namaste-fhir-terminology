@@ -2,8 +2,9 @@
 
 The repository owner, Sunny Thakur, adopted the scoped MIT application-code
 licence by merging PR #5 on 16 December 2026 (merge commit
-6b96257bca32102d09914b34d5980511841f22e7). Sarthak Kulkarni authorised his
-original contributions. This covers the approving contributors' original
+6b96257bca32102d09914b34d5980511841f22e7). Sarthak Kulkarni, the confirmed project creator and lead developer, authorises
+MIT licensing of his original application code. Repository hosting ownership
+is separate from application authorship. This covers the approving contributors' original
 application code; it does not invent consent from other copyright holders.
 Git history identifies MemoCode101's contribution as README.md only; any
 unapproved historical README material remains outside this grant. Contributor

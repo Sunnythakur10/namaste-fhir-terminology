@@ -1,8 +1,9 @@
 # NAMASTE–FHIR Terminology Mapping Demo
 
-**Original application code: scoped MIT licence adopted by the repository owner. Supplied references, official terminology, unapproved historical contributor text and external dependencies are not covered by that code grant.** See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [proposal #5](https://github.com/Sunnythakur10/namaste-fhir-terminology/pull/5).
+**Creator and lead developer: Sarthak Kulkarni. Original application code: MIT. Supplied references, official terminology, unapproved historical contributor text and external dependencies are not covered by that code grant.** See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [proposal #5](https://github.com/Sunnythakur10/namaste-fhir-terminology/pull/5).
 
-A collaborative Smart India Hackathon prototype connecting a small synthetic
+A Smart India Hackathon prototype created and built by Sarthak Kulkarni,
+connecting a small synthetic
 NAMASTE-style dataset with demonstration ICD mappings and FHIR-shaped resources.
 This is **not an operational Ministry service, certified FHIR implementation,
 clinical coding tool or real ABHA/OAuth integration**.

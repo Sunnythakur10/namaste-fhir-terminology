@@ -1,13 +1,23 @@
 # Team, standards and external resources
 
-## Contribution boundaries
+## Project creator and application authorship
 
-Git history records Sunny Thakur / `Sunnythakur10`, `MemoCode101`, Sarthak Prasad
-Kulkarni and `copilot-swe-agent[bot]`. Handle aliases are not independently
-merged into one identity. Sarthak's direct commits cover UI organization,
-landing/conversion screens and integration; merge commits record review and
-integration of AI-assisted search/UI/demo work. No sole authorship of the
-whole platform, medical terminologies or standards is claimed.
+**Sarthak Kulkarni is the project creator and lead developer.** He confirmed
+on 16 December 2026 that he created and built the original NAMASTE-FHIR
+application. His work is not limited to the UI commits visible under one account.
+
+The repository is hosted under Sunny Thakur's GitHub account. Repository/account
+ownership and project authorship are separate; hosting the repository does not
+by itself establish who designed or built the application. Sunny's merge of the
+licence PR is recorded as a repository-administration action, not as proof of
+original application authorship.
+
+Git records Sunny Thakur / `Sunnythakur10`, `MemoCode101`, Sarthak Prasad Kulkarni
+and `copilot-swe-agent[bot]`. Those records and actual contributor credits are
+preserved; account/commit labels alone are not used to infer exclusive ownership
+or a complete division of development work. AI-assisted contributions remain
+identified. External standards, terminology, supplied documents and libraries
+are not claimed as Sarthak's original work.
 
 ## Standards and services
 
