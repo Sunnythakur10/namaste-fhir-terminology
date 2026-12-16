@@ -6,4 +6,4 @@
 - HL7 FHIR R4: https://www.hl7.org/fhir/R4/license.html records CC0 specification terms; terminology and trademarks have separate terms.
 - Additional permissions are not recorded as granted. Preserve written decisions and exact source versions before redistributing permission-pending assets.
 
-Code-licence and reference provenance request: https://github.com/Sunnythakur10/namaste-fhir-terminology/pull/5 . Owner review requested from Sunnythakur10; approvals are pending.
+Code-licence and reference provenance request: https://github.com/Sunnythakur10/namaste-fhir-terminology/pull/5 . Owner Sunnythakur10 merged PR #5 on 16 December 2026. The scoped code licence is adopted; exact external reference rights and any unapproved historical contributor material remain separate.

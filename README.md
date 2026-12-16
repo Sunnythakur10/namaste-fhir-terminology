@@ -1,5 +1,7 @@
 # NAMASTE–FHIR Terminology Mapping Demo
 
+**Original application code: scoped MIT licence adopted by the repository owner. Supplied references, official terminology, unapproved historical contributor text and external dependencies are not covered by that code grant.** See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [proposal #5](https://github.com/Sunnythakur10/namaste-fhir-terminology/pull/5).
+
 A collaborative Smart India Hackathon prototype connecting a small synthetic
 NAMASTE-style dataset with demonstration ICD mappings and FHIR-shaped resources.
 This is **not an operational Ministry service, certified FHIR implementation,
@@ -75,4 +77,4 @@ visibility, application licences and third-party rights remain unchanged.
 
 ## Team code licence and external materials
 
-A scoped MIT application-code licence is being proposed for repository-owner/contributor approval. No approval is assumed. External references, official terminology, dummy/generated datasets and dependencies retain separate ownership; see THIRD_PARTY_NOTICES.md and docs/PERMISSIONS.md. Supplied third-party material is not claimed as our original work.
+A scoped MIT application-code licence was adopted by owner Sunny Thakur in PR #5. The recorded grant covers approving contributors' original code; no consent is invented for excluded materials. External references, official terminology, dummy/generated datasets and dependencies retain separate ownership; see THIRD_PARTY_NOTICES.md and docs/PERMISSIONS.md. Supplied third-party material is not claimed as our original work.

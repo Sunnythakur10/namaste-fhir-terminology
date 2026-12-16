@@ -1,10 +1,13 @@
-# Proposed code licence scope
+# Adopted code licence scope
 
-This branch proposes MIT licensing for the team's authorised original application
-code only. It is submitted for copyright-holder review; it is not evidence that
-all contributors have consented. Sarthak Kulkarni has authorised his own original
-contributions. Repository owner Sunny Thakur must confirm the other applicable
-copyright holders' agreement before merging this proposal.
+The repository owner, Sunny Thakur, adopted the scoped MIT application-code
+licence by merging PR #5 on 16 December 2026 (merge commit
+6b96257bca32102d09914b34d5980511841f22e7). Sarthak Kulkarni authorised his
+original contributions. This covers the approving contributors' original
+application code; it does not invent consent from other copyright holders.
+Git history identifies MemoCode101's contribution as README.md only; any
+unapproved historical README material remains outside this grant. Contributor
+attribution is retained. See CONTRIBUTOR_LICENSE_APPROVAL.md.
 
 The MIT grant excludes references/** (including the supplied framework PDF and
 challenge text), dataset/**, fhir-output*/**, screenshots/images/fonts, official

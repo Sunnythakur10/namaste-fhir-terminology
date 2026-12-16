@@ -14,8 +14,9 @@ underlying libraries. Existing contributor records remain intact.
 | FastAPI, Uvicorn, pandas, Requests, python-dotenv, Chart.js | Respective upstream authors | Retain upstream package notices and licences. |
 | FuzzyWuzzy and python-Levenshtein | Respective upstream authors | Copyleft package terms remain separate; do not relicense those dependencies MIT. |
 
-Original application contributions have multiple copyright holders. An MIT
-application-code proposal is submitted for owner/contributor approval; its
-existence does not mean approval has been obtained. No confidential data or
+Original application contributions have multiple copyright holders. Owner
+Sunny Thakur adopted scoped MIT code licensing by merging PR #5; Sarthak
+authorised his own original contributions. Unapproved historical README
+material and third-party assets are excluded; no other consent is invented. No confidential data or
 credential is included in licence requests. Optional WHO access remains
 owner-provided with blank BYOK defaults.
