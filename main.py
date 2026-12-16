@@ -10,6 +10,10 @@ from datetime import datetime
 from typing import Dict, Any, List, Optional
 from fuzzywuzzy import fuzz, process
 import re
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # Setup logging for audit trails (EHR compliance)
 logging.basicConfig(filename='audit.log', level=logging.INFO, 
@@ -20,23 +24,27 @@ app = FastAPI(title="NAMASTE-ICD11 TM2 Micro-Service")
 # CORS middleware
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=[origin.strip() for origin in os.getenv("NAMASTE_ALLOWED_ORIGINS", "http://localhost:8000,http://127.0.0.1:8000").split(",") if origin.strip() and origin.strip() != "*"],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
 @app.post("/token")
 def get_token(form_data: OAuth2PasswordRequestForm = Depends()):
+    if os.getenv("NAMASTE_DEMO_MODE", "").lower() != "true":
+        raise HTTPException(status_code=503, detail="Synthetic demo mode is disabled; real ABHA authentication is not implemented.")
     return {"access_token": "mock-abha-token", "token_type": "bearer"}
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="token")
 
 # Mock ABHA token validation
 def verify_abha_token(token: str = Depends(oauth2_scheme)):
+    if os.getenv("NAMASTE_DEMO_MODE", "").lower() != "true":
+        raise HTTPException(status_code=503, detail="Synthetic demo mode is disabled.")
     if token != "mock-abha-token":
         raise HTTPException(status_code=401, detail="Invalid ABHA token")
-    logging.info(f"Access granted with token: {token}")
+    logging.info("Synthetic demonstration access granted")
     return token
 
 # Mock ICD-11 mappings based on NEW dummy dataset codes (replace with real WHO API)
@@ -428,7 +436,7 @@ def upload_bundle(bundle: Dict[str, Any] = Body(...)):
         "lastUpdated": datetime.utcnow().isoformat(),
         "security": [{"system": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality", "code": "N"}]
     }
-    logging.info(f"Bundle uploaded: {json.dumps(bundle, indent=2)}")
+    logging.info("Synthetic demonstration bundle received")
     return {"status": "uploaded", "bundle": bundle}
 
 # Analytics (updated for new columns: by_disease, by_state; removed by_ayush_system and by_outcome)
@@ -490,4 +498,4 @@ def get_conceptmap(token: str = Depends(verify_abha_token)):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="127.0.0.1", port=8000)
