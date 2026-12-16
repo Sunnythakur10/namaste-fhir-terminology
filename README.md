@@ -72,3 +72,7 @@ an actual government deployment or approval.
 Read the [public project overview](https://combustrrr.github.io/project-overviews/namaste-fhir/) or use the
 [QR card and downloadable summary](docs/portfolio/README.md). Source-code
 visibility, application licences and third-party rights remain unchanged.
+
+## Team code licence and external materials
+
+A scoped MIT application-code licence is being proposed for repository-owner/contributor approval. No approval is assumed. External references, official terminology, dummy/generated datasets and dependencies retain separate ownership; see THIRD_PARTY_NOTICES.md and docs/PERMISSIONS.md. Supplied third-party material is not claimed as our original work.

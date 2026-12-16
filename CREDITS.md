@@ -38,3 +38,7 @@ relicense them. Preserve all upstream notices for installed/bundled versions.
 No patient record, credential or reference PDF is copied into the public
 portfolio summary. A dummy dataset is demonstration input, not proof of real
 patient monitoring, real Ministry use or clinical validation.
+
+## Explicit ownership and permission requests
+
+The supplied framework PDF, SIH challenge statement, official terminologies and standards are **not claimed as original Sarthak-authored material**. Exact sources, terms and contact routes are in THIRD_PARTY_NOTICES.md and docs/PERMISSIONS.md. An application-code licence requires approval from the relevant team copyright holders; no permission is invented.
