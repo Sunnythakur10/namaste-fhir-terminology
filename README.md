@@ -66,3 +66,9 @@ Public repository visibility is preserved. Third-party code, terminology,
 reference documents and data retain their own terms; see [LICENSES.md](LICENSES.md).
 Historical Ministry-facing presentations are demo material and do not establish
 an actual government deployment or approval.
+
+## Public project overview and QR card
+
+Read the [public project overview](https://combustrrr.github.io/project-overviews/namaste-fhir/) or use the
+[QR card and downloadable summary](docs/portfolio/README.md). Source-code
+visibility, application licences and third-party rights remain unchanged.
